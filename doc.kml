@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Our Food Network</name>
+    <Style id="Community-Garden">
+      <IconStyle>
+        <scale>1</scale>
+        <Icon>
+          <href>images/grain_amber.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="Community-Orchard">
+      <IconStyle>
+        <scale>1</scale>
+        <Icon>
+          <href>images/tree-deciduous_light-green.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="Public-Drinking-Fountain">
+      <IconStyle>
+        <scale>1</scale>
+        <Icon>
+          <href>images/fountain_blue.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Placemark>
+      <name>Students for Environmental Action (SEA) Community Garden</name>
+      <styleUrl>#Community-Garden</styleUrl>
+      <description><![CDATA[<h1>Students for Environmental Action (SEA) Community Garden</h1><p><b>Type:</b><br>Community Garden</p><p><b>Location:</b><br>Corner of Dundas & Forth Streets, Dunedin North, Dunedin</p><p><b>Open Hours:</b><br>Working bee notifications posted on Facebook page.</p><p><b>Contact:</b><br>Emily Wells - Student Garden Co-ordinator.<br />seaotagouni@gmail.com</p><p><b>Facebook:</b><br><a href="http://facebook.com/StudentsforEnvironmentalActionOtago/"><span style="color: #434343;">facebook.com/StudentsforEnvironmentalActionOtago/</span></a></p><p><b>Details:</b><br>Produce, flowers and composting primarily for (but not limited to) students - volunteers share in taking home the produce harvested, but produce is free for anyone. Onsite composting and worm farms also available for food waste. </p>]]></description>
+      <ExtendedData>
+        <Data name="Name">
+          <value>Students for Environmental Action (SEA) Community Garden</value>
+        </Data>
+        <Data name="Type">
+          <value>Community Garden</value>
+        </Data>
+        <Data name="Location">
+          <value>Corner of Dundas &amp; Forth Streets, Dunedin North, Dunedin</value>
+        </Data>
+        <Data name="Open Hours">
+          <value>Working bee notifications posted on Facebook page.</value>
+        </Data>
+        <Data name="Contact">
+          <value>Emily Wells - Student Garden Co-ordinator.
+seaotagouni@gmail.com</value>
+        </Data>
+        <Data name="Facebook">
+          <value>facebook.com/StudentsforEnvironmentalActionOtago/</value>
+        </Data>
+        <Data name="Details">
+          <value>Produce, flowers and composting primarily for (but not limited to) students - volunteers share in taking home the produce harvested, but produce is free for anyone. Onsite composting and worm farms also available for food waste.</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>170.519664610323,-45.8628915059172,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Otago Polytechnic Living Campus</name>
+      <styleUrl>#Community-Garden</styleUrl>
+      <description><![CDATA[<h1>Otago Polytechnic Living Campus</h1><p><b>Type:</b><br>Community Garden</p><p><b>Location:</b><br>Otago Polytechnic outdoor campus area - Harbour Terrace, Dunedin North, Dunedin</p><p><b>Open Hours:</b><br>As produce is ready for picking and as needed by community members.</p><p><b>Contact:</b><br><strong>Kim Thomas</strong><br />kim.thomas@op.ac.nz<br /><strong>Lisa Burton</strong><br />lisa.burton@op.ac.nz</p><p><b>Website:</b><br><a href="https://www.op.ac.nz/about/sustainability/living-campus-gardens"><span style="color: #434343;">https://www.op.ac.nz/about/sustainability/living-campus-gardens</span></a></p><p><b>Details:</b><br>Take your pick or grow your own.  Everything grown on the living garden is free for anyone in the community to come and pick.  Take your pick of fresh leafy greens, fruit, veggies and herbs. Be sure to wash your produce before you eat it, after all, our living campus garden is it's own ecosystem.<br />You can even grow your own vegetables by adopting your own garden plot, and take advice from our living garden team. Get in touch if you'd like to know more.</p>]]></description>
+      <ExtendedData>
+        <Data name="Name">
+          <value>Otago Polytechnic Living Campus</value>
+        </Data>
+        <Data name="Type">
+          <value>Community Garden</value>
+        </Data>
+        <Data name="Location">
+          <value>Otago Polytechnic outdoor campus area - Harbour Terrace, Dunedin North, Dunedin</value>
+        </Data>
+        <Data name="Open Hours">
+          <value>As produce is ready for picking and as needed by community members.</value>
+        </Data>
+        <Data name="Contact">
+          <value>Kim Thomas
+kim.thomas@op.ac.nz
+Lisa Burton
+lisa.burton@op.ac.nz</value>
+        </Data>
+        <Data name="Website">
+          <value>https://www.op.ac.nz/about/sustainability/living-campus-gardens</value>
+        </Data>
+        <Data name="Details">
+          <value>Take your pick or grow your own.  Everything grown on the living garden is free for anyone in the community to come and pick.  Take your pick of fresh leafy greens, fruit, veggies and herbs. Be sure to wash your produce before you eat it, after all, our living campus garden is it's own ecosystem.
+You can even grow your own vegetables by adopting your own garden plot, and take advice from our living garden team. Get in touch if you'd like to know more.</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>170.51947160341362,-45.86620757253697,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Oval Reserve (DCC)</name>
+      <styleUrl>#Public-Drinking-Fountain</styleUrl>
+      <description><![CDATA[<h1>The Oval Reserve (DCC)</h1><p><b>Type:</b><br>Public Drinking Fountain</p><p><b>Location:</b><br>Western side of Oval Reserve, parallel to Princes Street beside the Jean McLean Pavilion building - Princes Street, Dunedin Central, Dunedin</p>]]></description>
+      <ExtendedData>
+        <Data name="Name">
+          <value>The Oval Reserve (DCC)</value>
+        </Data>
+        <Data name="Type">
+          <value>Public Drinking Fountain</value>
+        </Data>
+        <Data name="Location">
+          <value>Western side of Oval Reserve, parallel to Princes Street beside the Jean McLean Pavilion building - Princes Street, Dunedin Central, Dunedin</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>170.49645134676112,-45.8876778857171,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>DCBC Concord Community Orchard</name>
+      <styleUrl>#Community-Orchard</styleUrl>
+      <description><![CDATA[<h1>DCBC Concord Community Orchard</h1><p><b>Type:</b><br>Community Orchard</p><p><b>Location:</b><br>Dunedin City Baptist Church grounds - 19 Main South Road, Concord, Dunedin</p><p><b>Open Hours:</b><br>Open 24/7 - small orchard as part of wider DCBC community garden.</p><p><b>Contact:</b><br>Malcolm Cowan<br />0272292506<br />malcolm.cowan.nz@gmail.com<br />DCBC Office<br />03 4884222<br />office@dcbc.co.nz</p><p><b>Details:</b><br>Free produce from community garden & orchard is also available at Lazarus Food kiosk at front entrance.</p>]]></description>
+      <ExtendedData>
+        <Data name="Name">
+          <value>DCBC Concord Community Orchard</value>
+        </Data>
+        <Data name="Type">
+          <value>Community Orchard</value>
+        </Data>
+        <Data name="Location">
+          <value>Dunedin City Baptist Church grounds - 19 Main South Road, Concord, Dunedin</value>
+        </Data>
+        <Data name="Open Hours">
+          <value>Open 24/7 - small orchard as part of wider DCBC community garden.</value>
+        </Data>
+        <Data name="Contact">
+          <value>Malcolm Cowan
+0272292506
+malcolm.cowan.nz@gmail.com
+DCBC Office
+03 4884222
+office@dcbc.co.nz</value>
+        </Data>
+        <Data name="Details">
+          <value>Free produce from community garden &amp; orchard is also available at Lazarus Food kiosk at front entrance.</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>170.45698392087957,-45.90109129034059,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>
